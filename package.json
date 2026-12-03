@@ -1,1 +1,0 @@
-{"name":"jarvis-viralize","version":"2.0.0","type":"module","scripts":{"test":"node --test test/worker.test.js","deploy":"wrangler deploy"},"engines":{"node":">=22"},"devDependencies":{"wrangler":"^4"}}
