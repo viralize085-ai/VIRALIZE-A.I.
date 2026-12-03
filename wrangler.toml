@@ -1,4 +1,4 @@
-name = "jarvis-viralize"
+name = "viralize-a-i"
 main = "src/worker.js"
 compatibility_date = "2025-01-01"
 
